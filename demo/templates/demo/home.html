@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://matcha.mizu.sh/@syntax-highlighting.css">
+</head>
+<body>
+    <div class="header">
+        <div>
+        <h1>welcome {{ user.username }} </h1>
+        {% if user.is_admin %}
+            <p>You are an administrator.</p>
+        {% endif %}
+    </div>
+     <a href="{% url 'demo:logout'%}">Logout</a>
+</body>
+</html>
